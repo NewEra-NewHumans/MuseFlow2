@@ -81,10 +81,11 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
 
         {/* Header: Icon + Brand + Version + Subtitle */}
         <div className="flex items-center gap-4">
-          <div className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-violet-400/40 bg-gradient-to-br from-slate-900 via-indigo-950 to-zinc-900 shadow-lg shadow-violet-500/20">
-            <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-cyan-500/20 via-violet-500/20 to-amber-400/25 blur-sm" />
-            <Sparkles className="relative h-8 w-8 text-cyan-300 drop-shadow-[0_0_10px_rgba(103,232,249,0.65)]" />
-          </div>
+          <img
+            src="/favicon.png"
+            alt="MuseFlow"
+            className="h-16 w-16 shrink-0 rounded-2xl border border-violet-400/40 object-cover shadow-lg shadow-violet-500/20"
+          />
 
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2.5">

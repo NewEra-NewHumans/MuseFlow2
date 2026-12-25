@@ -48,9 +48,11 @@ export function App() {
       {/* Left Sidebar */}
       <aside className="flex w-16 flex-col items-center border-r border-zinc-800 bg-zinc-950 py-4 sm:w-48 sm:items-stretch sm:px-3">
         <div className="mb-6 flex items-center justify-center gap-2.5 px-2 sm:justify-start">
-          <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-fuchsia-600 text-white shadow-lg shadow-violet-500/20">
-            <Sparkles className="h-4 w-4" />
-          </div>
+          <img
+            src="/favicon.png"
+            alt="MuseFlow"
+            className="h-8 w-8 shrink-0 rounded-xl border border-violet-500/30 object-cover shadow-lg shadow-violet-500/20"
+          />
           <div className="hidden sm:block">
             <div className="text-sm font-bold tracking-wide text-zinc-100">MuseFlow</div>
             <div className="text-[10px] text-zinc-500">无限画布创作台</div>
